@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1200" viewBox="0 0 800 1200">
+  <defs>
+    <linearGradient id="orchardBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c1018"/>
+      <stop offset="1" stop-color="#223047"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1200" fill="url(#orchardBg)"/>
+  <g opacity="0.5" fill="#8bd66b">
+    <circle cx="320" cy="500" r="90"/>
+    <rect x="300" y="590" width="40" height="160"/>
+    <rect x="360" y="590" width="40" height="160"/>
+  </g>
+  <g stroke="#b3c7ff" stroke-width="8" opacity="0.4">
+    <circle cx="460" cy="500" r="70" fill="none"/>
+    <path d="M460 430 v-40 M460 570 v40 M390 500 h-40 M530 500 h40"/>
+  </g>
+  <text x="60" y="120" font-size="52" fill="#e6e8ef" font-family="Inter, Arial" font-weight="700">Iron Orchard</text>
+  <text x="60" y="170" font-size="24" fill="#a9b1d6" font-family="Inter, Arial">Forge & Feather</text>
+</svg>

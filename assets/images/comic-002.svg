@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1200" viewBox="0 0 800 1200">
+  <defs>
+    <linearGradient id="noirBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0c0f14"/>
+      <stop offset="1" stop-color="#1d2739"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1200" fill="url(#noirBg)"/>
+  <g opacity="0.35">
+    <rect x="80" y="220" width="640" height="18" fill="#ff6b6b"/>
+    <rect x="80" y="320" width="640" height="12" fill="#ffd66b"/>
+    <rect x="80" y="420" width="640" height="16" fill="#6bffea"/>
+    <rect x="80" y="520" width="640" height="10" fill="#b76bff"/>
+  </g>
+  <rect x="100" y="240" width="600" height="740" rx="14" fill="#0f1528" opacity="0.5"/>
+  <text x="60" y="120" font-size="54" fill="#e6e8ef" font-family="Inter, Arial" font-weight="700">Shadow Lanes #12</text>
+  <text x="60" y="170" font-size="24" fill="#a9b1d6" font-family="Inter, Arial">Urban Ink</text>
+</svg>

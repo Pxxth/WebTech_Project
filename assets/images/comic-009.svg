@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1200" viewBox="0 0 800 1200">
+  <defs>
+    <linearGradient id="deepBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#081016"/>
+      <stop offset="1" stop-color="#103046"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1200" fill="url(#deepBg)"/>
+  <g opacity="0.5">
+    <path d="M80 480 q160 -80 320 0 t320 0" fill="none" stroke="#6bd3ff" stroke-width="8"/>
+    <path d="M80 580 q160 -80 320 0 t320 0" fill="none" stroke="#6b9bff" stroke-width="6"/>
+  </g>
+  <text x="60" y="120" font-size="52" fill="#e6e8ef" font-family="Inter, Arial" font-weight="700">Deep Current #9</text>
+  <text x="60" y="170" font-size="24" fill="#a9b1d6" font-family="Inter, Arial">Blue Tide</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1200" viewBox="0 0 800 1200">
+  <defs>
+    <linearGradient id="cinderSnowBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#131720"/>
+      <stop offset="1" stop-color="#1f2740"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1200" fill="url(#cinderSnowBg)"/>
+  <g>
+    <path d="M240 540 c0 -80 80 -140 160 -140 c80 0 140 60 140 140" fill="none" stroke="#ff6b6b" stroke-width="10" opacity="0.6"/>
+    <path d="M540 740 c0 80 -80 140 -160 140 c-80 0 -140 -60 -140 -140" fill="none" stroke="#6bd3ff" stroke-width="10" opacity="0.6"/>
+  </g>
+  <text x="60" y="120" font-size="52" fill="#e6e8ef" font-family="Inter, Arial" font-weight="700">Cinder & Snow</text>
+  <text x="60" y="170" font-size="24" fill="#a9b1d6" font-family="Inter, Arial">Evergreen Comics</text>
+</svg>
